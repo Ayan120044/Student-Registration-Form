@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <div id="logo"></div>
+            <h3 id="clg-name">Mahatma Jyotiba Phule Rohilkhand University- Admission Portal
+                Admission Session <br>2025-26</h3>
+            <i class="fa-solid fa-bars" id="menu"></i>
+        </nav>
+    </header>
+    <section id="reg-form">
+        <div id="container">
+          <h2>Registration form</h2><hr class="thin">
+          <form action="/server">
+            <label for="Sname">Applicant's Full Name (As per class X/XII Marksheet)</label>
+            <input type="text" id="Sname" placeholder="Applicant's Name">
+
+            <label for="Sdob">Applicant's Date of Birth (As per class X/XII Marksheet)</label>
+            <input type="date" id="Sdob">
+
+            <label for="Semail">Applicant's Email (Please use your own email as this will be used for all official communication)</label>
+            <input type="email" id="Semail" placeholder="Applicant's Email Address">
+
+            <label for="Spassword">Password (Minimum 8 characters)</label>
+            <input type="password" id="Spassword" placeholder="Password">
+
+            <label for="Spassword-r">Re-Enter Password</label>
+            <input type="password" id="Spassword-r" placeholder="Confirm Password">
+
+            <label for="Smob-number">Mobile Number</label>
+            <input type="number" id="Smob-number" placeholder="10 Digit Mobile Number">
+
+            <label for="Smob-number-r">Re-Enter Mobile Number</label>
+            <input type="number" id="Smob-number-r" placeholder="10 Digit Mobile Number">
+
+            <p>Captcha Verification (Type the text shown in the image)</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ovhZfIre6c0ZV_nsT46ihvVyNT0R2Qtl0Tac5G__uW0GjMnzeblZDH7S-ywXub1n0H4&usqp=CAU" alt="captcha-img">
+            <input type="text">
+            <p>*Click on the text to change</p><br><hr>
+            <button>Register</button>
+          </form>
+        </div>
+    </section>
+    <footer>
+        <div id="footer">
+            <h3>Mahatma Jyotiba Phule Rohilkhand University Admissions 2025-26</h3>
+            <p>Welcome to the Mahatma Jyotiba Phule Rohilkhand University Admission Portal. </p>
+            <br>
+            <h3>Quick Links</h3>
+            <a href="#">Home</a>
+            <a href="#">Public Notice</a>
+            <a href="#">Universities</a>
+            <a href="#">Programme Information</a>
+            <br>
+            <h3>Follow Us</h3>
+            <a href="#">Twitter</a>
+            <a href="#">Department Website</a>
+            <br>
+            <h3>Contact Us</h3>
+            <p>Mahatma Jyotiba Phule Rohilkhand University, </p>
+            <p>Uttar Pradesh.</p>
+            <p>Uttar Pradesh - 243006</p>
+            <p>helplinesamarth@mjpru.ac.in</p>
+        </div>
+        <div id="copyright">
+            Copyright © Designed and Developed by Samarth eGov | Content by Uttar Pradesh State Higher Education
+        </div>
+    </footer>
+</body>
+</html>
